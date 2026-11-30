@@ -1,7 +1,7 @@
-# checks if password is more than or equal to 8 characters
+
 def passlen_checker(user_password):
     return len(user_password) >= 8
-# uhh checks how many of each character type is in the password and incriment the variable +1 per type of that character in that password
+
 def char_types(user_password):
     upper_p = 0
     lower_p = 0
